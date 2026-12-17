@@ -1,0 +1,19 @@
+Exercise 1 – Addition function
+
+Create a function that accepts two numbers and returns their sum.
+
+Exercise 2 – Even or odd function
+
+Create a function that accepts a number and returns whether it is even or odd.
+Exercise 3 – Largest number
+
+Create a function that accepts three numbers and returns the largest.
+Exercise 4 – Student grade function
+
+Create a function that accepts a mark and returns the corresponding grade.
+Exercise 5 – Area calculator
+
+Create separate functions to calculate the area of a square, rectangle and circle.
+Exercise 6 – Simple calculator using functions
+
+Create separate functions for addition, subtraction, multiplication and division. Call the appropriate function based on the user's choice.

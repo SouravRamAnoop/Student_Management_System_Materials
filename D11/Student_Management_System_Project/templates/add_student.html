@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Add Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Register Student</h1>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        <form method="POST">
+
+            <label>Student ID</label>
+            <input type="number" name="student_id" required>
+
+            <label>Name</label>
+            <input type="text" name="name" required>
+
+            <label>Age</label>
+            <input type="number" name="age" required>
+
+            <label>Course</label>
+
+            <select name="course" required>
+                <option value="">Select Course</option>
+                <option value="Python">Python</option>
+                <option value="React">React</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Mark</label>
+            <input type="number" name="mark" min="0" max="100" required>
+
+            <button type="submit">Register Student</button>
+
+        </form>
+
+        <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+
+    </div>
+
+</body>
+
+</html>

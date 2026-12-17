@@ -1,0 +1,23 @@
+Exercise 1 – Create a fruits list
+
+Create a list containing five fruits. Display each fruit using a for loop.
+
+Exercise 2 – Employee dictionary
+
+Create a dictionary containing employee name, ID, department and salary. Display all details.
+
+Exercise 3 – Add items to a list
+
+Ask the user to enter three names and add them to a list. Display all names.
+
+Exercise 4 – Multiple employee records
+
+Create a list containing three employee dictionaries. Display their names and departments.
+
+Exercise 5 – Student records
+
+Create a list of student dictionaries containing name, age and mark. Display all student records.
+
+Exercise 6 – Count students
+
+Using the Student Management System list, display the total number of registered students using len().

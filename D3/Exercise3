@@ -1,0 +1,23 @@
+Exercise 1 – Count from 1 to 50
+
+Use a while loop to display numbers from 1 to 50.
+
+Exercise 2 – Reverse counting
+
+Display numbers from 20 down to 1 using a loop.
+
+Exercise 3 – Multiplication table
+
+Get a number from the user and display its multiplication table from 1 to 20.
+
+Exercise 4 – Sum of even numbers
+
+Calculate the sum of all even numbers between 1 and 100.
+
+Exercise 5 – Number guessing loop
+
+Ask the user to enter a secret number. Continue asking until the correct number is entered. Use break when the answer is correct.
+
+Exercise 6 – Skip multiples of 3
+
+Print numbers from 1 to 30, but skip numbers divisible by 3 using continue.

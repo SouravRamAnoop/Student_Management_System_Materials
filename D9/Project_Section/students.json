@@ -1,0 +1,19 @@
+
+[
+    {
+        "id": "101",
+        "name": "John",
+        "age": 22,
+        "course": "Python",
+        "email": "john@gmail.com",
+        "mark": 85
+    },
+    {
+        "id": "102",
+        "name": "David",
+        "age": 23,
+        "course": "Django",
+        "email": "david@gmail.com",
+        "mark": 90
+    }
+]

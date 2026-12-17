@@ -1,0 +1,21 @@
+Practice activities for students
+
+Exercise 1 – Personal Information
+
+Write a program to collect and display:
+- Name
+- Age
+- Place
+- Qualification
+
+Exercise 2 – Employee Details
+
+Collect employee name, employee ID, department and salary. Display all the details.
+
+Exercise 3 – Product Details
+
+Collect product name, price and quantity. Display the entered information.
+
+Exercise 4 – College Details
+
+Collect college name, student name, course and register number. Display them in a formatted output.
